@@ -13,7 +13,7 @@ Push the feature branch to remote once completed, and the branch will be created
 
 Go to Github and send a pull request (against the staging branch) describing the changes you have made (summary of all the commits).   
 
-The naming convention for each pull request will be: 
+The naming convention for each pull request is: 
   
 `[Chopbox  <Pivotal-Tracker-Story-ID>] Feature/Your Feature`   
 
@@ -31,7 +31,7 @@ Once the changes have been made, you can now delete the feature branch:
 
 
 ## Naming of the Branches
-We will mainly have the following branches:  
+We mainly have the following branches:  
 * `master`
 * `staging`
 * Feature branches, which will adopt the naming convention `feature/<feature-name>`
