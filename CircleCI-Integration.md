@@ -1,5 +1,5 @@
 # Circle CI Integration
-The main repository is already set up on CircleCI so you don't need to do this. However these notes are here for your reference should you wish to set up CircleCI in a future Laravel project.
+The main repository is already set up on CircleCI so you don't need to do this. However, these notes are here for your reference should you wish to set up CircleCI in a future Laravel project.
 
 ## circle.yml
 The first step is to create a file `circle.yml` file placed in the root of your repository. This file override some of the default settings that are assumed by CircleCI.
@@ -13,3 +13,12 @@ machine:
 ```
 
 Save the file, commit and push.
+
+## CircleCI
+If you log in to your CircleCI account and navigate to add projects you should be able to find a list of repositories you contribute to. Select your repository and click on the build button.
+
+This first build will probably fail due to the fact that Laravel was unable to find an APP_KEY environment variable. On the project settings page, you should see an entry called environment variables. Create `APP_KEY` and set it's value to anything that's 32 characters long. e.g xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+
+Now you can go back to the failed build and click rebuild.
+
+Done!
