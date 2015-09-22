@@ -12,5 +12,4 @@ machine:
     version: 5.5.11
 ```
 
-
-save the file, commit and push.
+Save the file, commit and push.
