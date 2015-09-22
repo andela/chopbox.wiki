@@ -17,7 +17,7 @@ Save the file, commit and push.
 ## CircleCI
 If you log in to your CircleCI account and navigate to add projects you should be able to find a list of repositories you contribute to. Select your repository and click on the build button.
 
-This first build will probably fail due to the fact that Laravel was unable to find an APP_KEY environment variable. On the project settings page, you should see an entry called environment variables. Create `APP_KEY` and set it's value to anything that's 32 characters long. e.g xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
+This first build will probably fail due to the fact that Laravel was unable to find an `APP_KEY` environment variable. On the project settings page, you should see an entry called environment variables. Create `APP_KEY` and set it's value to anything that's 32 characters long. e.g xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.
 
 Now you can go back to the failed build and click rebuild.
 
