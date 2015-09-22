@@ -11,7 +11,7 @@ Push the feature branch to remote once completed, and the branch will be created
 `$ git push origin feature/feature-name`  
 
 
-Go to Github and send a pull request (against the staging branch) describing the changes you've been (summary of all the commits).  
+Go to Github and send a pull request (against the staging branch) describing the changes you have made (summary of all the commits).  
 The naming convention for each pull request will be: 
   
 `[Chopbox  <Pivotal-Tracker-Story-ID>] Feature/Your Feature`   
