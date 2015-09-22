@@ -6,7 +6,7 @@ You create a feature branch:
 `$ git checkout -b feature/{feature-name} origin/staging`  
 
 
-Push the feature branch to remote once completed, and the branch will be created on the remote (origin) i.e. our Github repo   
+Push the feature branch to remote once completed, and the branch would be created on the remote (origin) i.e. our Github repo   
 
 `$ git push origin feature/feature-name`  
 
@@ -34,8 +34,8 @@ Once the changes have been made, you can now delete the feature branch:
 We mainly have the following branches:  
 * `master`
 * `staging`
-* Feature branches, which will adopt the naming convention `feature/<feature-name>`
-* Hot Fix branches, which will adopt the naming convention `feature/hotfix-<feature-name>`
+* Feature branches, which adopts the naming convention `feature/<feature-name>`
+* Hot Fix branches, which adopts the naming convention `feature/hotfix-<feature-name>`
 
 ## Commit Messages
 * Commit messages should be well-written and atomic giving description about changes made on that particular branch
