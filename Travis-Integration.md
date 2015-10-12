@@ -1,4 +1,4 @@
-# Circle CI Integration
+# Travis Integration
 The main repository is already set up on CircleCI so you don't need to do this. However, these notes are here for your reference should you wish to set up CircleCI in a future Laravel project.
 
 ## circle.yml
